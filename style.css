@@ -1,0 +1,55 @@
+body{
+    background-color: #90d1fd;
+
+}
+.main{
+    height: 100%;
+    width: 99%;
+    margin: auto;
+}
+.left{
+    float: left;
+    width: 50%;
+    height: 100%;
+     box-sizing: border-box;
+    padding: 20px;
+    
+
+}
+.right{
+    float: left;
+    width: 50%;
+    height: 100%;
+    box-sizing: border-box;
+    padding: 20px;
+    
+}
+.clear{
+    clear: both;
+}
+.LeftParagraph{
+        margin-block-start:0;
+            margin-block-end:0;
+    line-height: 40px;
+    font-size: 30px;
+}
+.icons-formating{
+    width: 50px; 
+    height: 50px;
+    color: white;
+}
+.phead{
+    font-size: 50px;color: #fc28ce; text-align: center;
+}
+input{
+    border: solid 1px black; 
+    border-radius:5px ;
+}
+select{
+     border: solid 1px black; 
+    border-radius:5px ;
+}
+textarea{
+     border: solid 1px black; 
+    border-radius:5px ;
+}
